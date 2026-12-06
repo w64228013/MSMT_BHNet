@@ -1,0 +1,12 @@
+{
+  "path": "../data_fitted",
+  "dataset": "Bullet holes external v3",
+  "train": "external_train.jsonl",
+  "val": "external_val.jsonl",
+  "test": "external_test.jsonl",
+  "expected_counts": {
+    "train": {"images": 464, "source_groups": 187},
+    "val": {"images": 74, "source_groups": 28},
+    "test": {"images": 143, "source_groups": 54}
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "path": "../data",
+  "dataset": "ProjectileImpactEvaluationSegm v2",
+  "train": "projectile_train.jsonl",
+  "val": "projectile_val.jsonl",
+  "test": "projectile_test.jsonl"
+}

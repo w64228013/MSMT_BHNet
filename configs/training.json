@@ -1,0 +1,41 @@
+{
+  "seeds": [38, 238, 987, 761, 561],
+  "model_scale": "s",
+  "imgsz": 640,
+  "batch": 16,
+  "workers": 4,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0005,
+  "momentum": 0.9,
+  "amp": true,
+  "deterministic": true,
+  "inference_conf": 0.25,
+  "nms_iou": 0.60,
+  "ap_conf": 0.001,
+  "max_det": 1000,
+  "base": {
+    "epochs": 300,
+    "lr0": 0.001,
+    "lrf": 0.1,
+    "warmup_epochs": 3,
+    "augmentation": {"degrees": 5.0, "translate": 0.05, "scale": 0.10, "fliplr": 0.5, "hsv_h": 0.01, "hsv_s": 0.30, "hsv_v": 0.20}
+  },
+  "converge": {
+    "epochs": 50,
+    "lr0": 0.0001,
+    "lrf": 0.1,
+    "warmup_epochs": 0,
+    "augmentation": {"degrees": 3.0, "translate": 0.02, "scale": 0.05, "fliplr": 0.5, "hsv_h": 0.005, "hsv_s": 0.15, "hsv_v": 0.10}
+  },
+  "method": {
+    "alpha_logit_init": 0.0,
+    "dice_weight": 1.0,
+    "boundary_weight": 0.25,
+    "target_weight": 1.0,
+    "boundary_band": 1,
+    "log_variance_limit": 4.0,
+    "mask_chunk": 16,
+    "freeze_target": false,
+    "detach_target": false
+  }
+}

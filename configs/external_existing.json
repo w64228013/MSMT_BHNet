@@ -1,0 +1,7 @@
+{
+  "path": "../data",
+  "dataset": "Bullet holes external v3",
+  "train": null,
+  "val": null,
+  "test": "external_test.jsonl"
+}
